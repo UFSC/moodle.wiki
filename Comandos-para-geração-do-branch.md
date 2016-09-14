@@ -7,6 +7,8 @@ git submodule add https://github.com/UFSC/moodle-local-report_config.git local/r
 git submodule add https://github.com/UFSC/moodle-report-unasus.git report/unasus
 git submodule add https://github.com/UFSC/moodle-webservice_soapfda.git webservice/soapfda
 git submodule add https://github.com/UFSC/moodle-local-wstcc.git local/wstcc
+git submodule init
+git submodule update
 ```
 
 Moodle issue: [MDL-40761](https://tracker.moodle.org/browse/MDL-40761) - LTI Consumer should send more user roles
