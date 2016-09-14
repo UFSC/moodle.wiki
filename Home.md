@@ -5,4 +5,4 @@ Este projeto é destinado à pré-configuração das ferramentas Moodle UFSC vol
 
 ## Comandos para geração do branch
 
-Os [[comandos para geração do branch|geracao_branch]] são para entender como o branch foi gerado e replicá-lo no futuro, caso seja necessário criar um novo branch base no futuro.
+Os [[comandos para geração do branch|Comandos para geração do branch]] são para entender como o branch foi gerado e replicá-lo no futuro, caso seja necessário criar um novo branch base no futuro.
