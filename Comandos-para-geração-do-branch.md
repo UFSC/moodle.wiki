@@ -9,11 +9,13 @@ git submodule add https://github.com/UFSC/moodle-webservice_soapfda.git webservi
 git submodule add https://github.com/UFSC/moodle-local-wstcc.git local/wstcc
 ```
 
-https://tracker.moodle.org/secure/attachment/38392/lti-patch-moodle-2.6.patch
+Moodle issue: [MDL-40761](https://tracker.moodle.org/browse/MDL-40761) - LTI Consumer should send more user roles
 
 <pre>
 cd mod/lti
-git apply --stat ~/Downloads/lti-patch-moodle-2.6.patch 
-git apply --check ~/Downloads/lti-patch-moodle-2.6.patch 
-git apply ~/Downloads/lti-patch-moodle-2.6.patch
+wget https://tracker.moodle.org/secure/attachment/50718/lti-patch-moodle-3.0.patch 
+git apply --stat lti-patch-moodle-3.0.patch.1
+git apply --check lti-patch-moodle-3.0.patch.1
+git apply lti-patch-moodle-3.0.patch.1
+rm lti-patch-moodle-3.0.patch.1
 <pre>
