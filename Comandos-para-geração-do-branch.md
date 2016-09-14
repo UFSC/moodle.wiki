@@ -13,9 +13,9 @@ Moodle issue: [MDL-40761](https://tracker.moodle.org/browse/MDL-40761) - LTI Con
 
 <pre>
 cd mod/lti
-wget https://tracker.moodle.org/secure/attachment/50718/lti-patch-moodle-3.0.patch 
-git apply --stat lti-patch-moodle-3.0.patch.1
-git apply --check lti-patch-moodle-3.0.patch.1
-git apply lti-patch-moodle-3.0.patch.1
-rm lti-patch-moodle-3.0.patch.1
+wget https://tracker.moodle.org/secure/attachment/50719/lti-patch-moodle-3.0.patch 
+git apply --stat lti-patch-moodle-3.0.patch
+git apply --check lti-patch-moodle-3.0.patch
+git apply lti-patch-moodle-3.0.patch
+rm lti-patch-moodle-3.0.patch
 <pre>
